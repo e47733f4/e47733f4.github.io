@@ -1,2 +1,5 @@
 title: Sofia's Website
 theme: minima
+minima:
+  skin: auto
+author: Sofia
